@@ -1,0 +1,6 @@
+{
+  "name": "Kosmosda sariq mushuk: Yulduz ovchisi",
+  "description": "Scratch 3.0 uchun to'liq blok-sxema, o'zgaruvchilar va Jon/Vaqt/Kombo/Qalqon mexanikalari bilan jonli o'ynaladigan arkada o'yin studiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
